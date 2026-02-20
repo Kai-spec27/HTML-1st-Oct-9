@@ -1,0 +1,145 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-light);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-wrapper {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    height: 85vh;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.form-section {
+    flex: 1;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-section h1 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: var(--text-dark);
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--brand-blue);
+}
+
+#saveBtn {
+    background-color: var(--brand-blue);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+#saveBtn:hover {
+    background-color: #3e5fbc;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.login-link a {
+    color: var(--brand-blue);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.directory-section {
+    flex: 1.2;
+    background-color: var(--brand-blue);
+    color: white;
+    padding: 50px;
+    overflow-y: auto;
+}
+
+.directory-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+
+.table-container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    padding: 15px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    opacity: 0.8;
+}
+
+td {
+    padding: 15px;
+    font-size: 0.9rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.empty-msg {
+    text-align: center;
+    padding: 40px;
+    opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+    .main-wrapper { 
+        flex-direction: column; 
+        height: auto; 
+    }
+    .directory-section { 
+        min-height: 300px; 
+    }
+
+}
+:root {
+    --brand-blue: #010502;
+    --bg-light: #f4f7f6;
+    --text-dark: #333;
+}

@@ -1,0 +1,14 @@
+body{
+    background-color: white;
+}
+h1{
+    color: blue;
+}
+i{
+    color: blue;
+    height: 100px;
+    width: 10px;
+    align-items: center;
+    justify-content: center;
+
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Auth System</title>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/signup.css">
+    </head>
+<body>
+
+    <div class="container" id="container">
+        <div class="form-container sign-up">
+            <form id="regForm">
+                <h1>Create Account</h1>
+                <div class="input-row">
+                    <input type="text" id="fname" placeholder="First Name">
+                    <input type="text" id="mname" placeholder="Middle Name">
+                </div>
+                <div class="input-row">
+                    <input type="text" id="lname" placeholder="Surname">
+                    <input type="number" id="age" placeholder="Age">
+                </div>
+                <input type="email" id="regEmail" placeholder="Email Address">
+                <input type="password" id="regPass" placeholder="Password (Min. 8 Chars)">
+                <input type="password" id="confirmPass" placeholder="Confirm Password">
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+
+        <div class="form-container sign-in">
+            <form id="loginForm">
+                <h1>Sign In</h1>
+                <input type="email" id="loginEmail" placeholder="Email">
+                <input type="password" id="loginPass" placeholder="Password">
+                <button type="submit">Sign In</button>
+            </form>
+        </div>
+
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Welcome Back!</h1>
+                    <p>Log in with your credentials to access your data.</p>
+                    <button class="hidden" id="loginToggle">Sign In</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <h1>Hello!</h1>
+                    <p>Not a member? Join us and start your journey.</p>
+                    <button class="hidden" id="registerToggle">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="data-view">
+        <h3>System User Logs</h3>
+        <div id="displayArea"></div>
+        <button id="clearAll" style="background:#cc0000; padding: 5px 15px; display:none;">Clear All</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,58 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 40px;
+    background: linear-gradient(to left, pink, beige);
+    color: #333;
+}
+
+h1 {
+    color: black;
+}
+
+h2 {
+    color:blue;
+    padding-bottom: 5px;
+}
+
+#activity-header {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #ffffff;
+    box-shadow: 0;
+}
+
+.definition-box {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #ffffff;
+    box-shadow: 0;
+}
+
+#id-definition {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #ffffff;
+    box-shadow: 0;
+}
+
+.note {
+    font-style: italic;
+    color: #dc3545;
+    padding: 5px;
+    margin-top: 10px;
+    border: 1px dotted #dc3545;
+    border-radius: 3px;
+}
+
+.name {
+
+    font-weight: bold;
+    color: blue;
+}
